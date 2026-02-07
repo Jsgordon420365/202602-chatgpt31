@@ -1,0 +1,19 @@
+{
+  "notebooklm": {
+    "max_sources_to_generate": 250,
+    "reserve_sources": 50,
+    "max_words_per_source": 480000
+  },
+  "filters": {
+    "min_turns_to_keep_thread": 3
+  },
+  "classification": {
+    "primary_only_by_default": true,
+    "secondary_replication_enabled": false,
+    "secondary_threshold_ratio": 0.7,
+    "max_secondary_themes_per_thread": 1
+  },
+  "source_type": "chatgpt",
+  "input_json_path": "C:\\_BACKUP\\_CHATGPT\\20260206\\conversations.json",
+  "output_dir": "C:\\_BACKUP\\_CHATGPT\\20260206\\NotebookLM_Corpus_202602071157"
+}

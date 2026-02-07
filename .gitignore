@@ -1,0 +1,29 @@
+# Data and Generated Outputs
+input/
+output/
+*-notebooklm-corpus/
+NotebookLM_Corpus_*/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.pytest_cache/
+
+# Agent/IDE Metadata
+.gemini/
+.agent/
+.vscode/
+.idea/
+
+# Task/Walkthrough (Agent specific)
+task.md
+walkthrough.md
+implementation_plan.md
+
+# OS specific
+.DS_Store
+Thumbs.db

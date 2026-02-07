@@ -1,0 +1,14 @@
+{
+  "themes": [
+    {"id":"01_Legal_Litigation","label":"Legal, litigation, discovery, forms, court, RFA, motions, pleadings"},
+    {"id":"02_Automation_DevSystems","label":"Automation, scripts, PowerShell, Python, MCP, pipelines, indexing, tooling"},
+    {"id":"03_AI_Tools_Models","label":"LLMs, prompts, ChatGPT, Claude, Gemini, Pi, Perplexity, NotebookLM, subscriptions"},
+    {"id":"04_Biz_Monetization","label":"Business, pricing, go-to-market, revenue, MVP, subscriptions, sales"},
+    {"id":"05_Writing_Content","label":"Essays, TTS, editing, rewriting, formatting, outlines"},
+    {"id":"06_Creative_Music","label":"Suno, lyrics, music prompts, audio, songwriting"},
+    {"id":"07_Creative_Images_Video","label":"Image generation, editing, Photoshop, video, visual prompts"},
+    {"id":"08_Personal_Family","label":"Family, relationships, communication, reflection, conflict"},
+    {"id":"09_Health_Productivity_ADHD","label":"ADHD, habits, productivity, routines, focus, overwhelm"},
+    {"id":"10_Other_Misc","label":"Miscellaneous, uncategorized"}
+  ]
+}
